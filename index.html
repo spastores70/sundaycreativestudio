@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sunday Creative Studio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">Sunday Creative Studio</div>
+
+  <nav id="navLinks">
+
+<a href="index.html">
+
+Home
+
+</a>
+
+<a href="products.html">
+
+Products
+
+</a>
+
+<a href="free-pack.html">
+
+Free Pack
+
+</a>
+
+<a href="about.html">
+
+About
+
+</a>
+
+<a href="contact.html">
+
+Contact
+
+</a>
+
+</nav>
+
+  <button class="menu-btn" onclick="toggleMenu()">☰</button>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <p class="badge">AI • VS Code • Digital Products</p>
+    <h1>Build. Publish. Create.</h1>
+    <p>
+      Beginner-friendly ebooks, code packs, website templates, and AI prompt systems
+      for creators, builders, and digital entrepreneurs.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#products" class="btn primary">Explore Products</a>
+      <a href="#resources" class="btn secondary">Free Starter Pack</a>
+    </div>
+  </div>
+</section>
+
+<section id="products" class="section">
+  <h2>Featured Products</h2>
+  <p class="section-text">Digital resources designed to help you build faster with AI and VS Code.</p>
+
+  <div class="cards">
+    <div class="card">
+      <span class="icon">📘</span>
+      <h3>100 Copy-Paste AI Prompts for VS Code</h3>
+      <p>Build websites, apps, dashboards, and fullstack projects faster with AI.</p>
+      <button>View Product</button>
+    </div>
+
+    <div class="card">
+      <span class="icon">💻</span>
+      <h3>How I Built 100 Websites in 3 Days</h3>
+      <p>A creator journey plus a 100-website starter code pack for VS Code.</p>
+      <button>View Product</button>
+    </div>
+
+    <div class="card">
+      <span class="icon">🎨</span>
+      <h3>Website Template Packs</h3>
+      <p>Ready-to-customize website starters for creators and small businesses.</p>
+      <button>Coming Soon</button>
+    </div>
+  </div>
+</section>
+
+<section id="resources" class="section dark-panel">
+  <h2>Free Creator Resources</h2>
+  <p>
+    Download starter files, guides, and templates to begin building your first digital project.
+  </p>
+  <a href="#" class="btn primary">Download Free Pack</a>
+</section>
+
+<section id="about" class="section about">
+  <div>
+    <h2>About Sunday Creative Studio</h2>
+    <p>
+      Sunday Creative Studio creates beginner-friendly digital resources for creators,
+      builders, and entrepreneurs who want to turn ideas into real projects.
+    </p>
+    <p>
+      Our mission is simple: make building feel possible.
+    </p>
+  </div>
+</section>
+
+<section id="newsletter" class="section newsletter">
+  <h2>Join the Builder List</h2>
+  <p>Get updates when new ebooks, templates, and code packs are released.</p>
+
+  <form onsubmit="subscribeUser(event)">
+    <input type="email" id="email" placeholder="Enter your email" required />
+    <button type="submit">Subscribe</button>
+  </form>
+
+  <p id="message"></p>
+</section>
+
+<footer>
+  <p>© 2026 Sunday Creative Studio. All rights reserved.</p>
+  <div>
+    <a href="privacy.html">Privacy Policy</a>
+<a href="terms.html">Terms</a>
+<a href="contact.html">Contact</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

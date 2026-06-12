@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Free Starter Pack | Sunday Creative Studio</title>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+<header class="navbar">
+  <div class="logo">Sunday Creative Studio</div>
+
+  <nav id="navLinks">
+
+<a href="index.html">
+
+Home
+
+</a>
+
+<a href="products.html">
+
+Products
+
+</a>
+
+<a href="free-pack.html">
+
+Free Pack
+
+</a>
+
+<a href="about.html">
+
+About
+
+</a>
+
+<a href="contact.html">
+
+Contact
+
+</a>
+
+</nav>
+
+  <button class="menu-btn" onclick="toggleMenu()">☰</button>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <p class="badge">FREE DOWNLOAD</p>
+
+    <h1>Free VS Code Starter Pack</h1>
+
+    <p>
+      Download beginner-friendly resources to help you start building websites,
+      organize your project folders, and use AI prompts inside VS Code.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#download" class="btn primary">Get Free Pack</a>
+      <a href="products.html" class="btn secondary">Explore Products</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>What’s Included</h2>
+
+  <div class="cards">
+    <div class="card">
+      <span class="icon">📁</span>
+      <h3>Starter Folder Guide</h3>
+      <p>
+        Learn how to organize HTML, CSS, JavaScript, and assets inside VS Code.
+      </p>
+    </div>
+
+    <div class="card">
+      <span class="icon">⚡</span>
+      <h3>Prompt Workflow</h3>
+      <p>
+        A simple AI workflow for turning ideas into starter websites faster.
+      </p>
+    </div>
+
+    <div class="card">
+      <span class="icon">💻</span>
+      <h3>Mini Website Template</h3>
+      <p>
+        A beginner-friendly starter layout you can customize and expand.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="download" class="section dark-panel">
+  <h2>Get the Free Pack</h2>
+
+  <p>
+    Enter your email and get access to the free starter resource.
+  </p>
+
+  <form onsubmit="downloadPack(event)" class="download-form">
+    <input type="email" id="freeEmail" placeholder="Enter your email" required />
+    <button type="submit">Send Me the Pack</button>
+  </form>
+
+  <p id="downloadMessage"></p>
+</section>
+
+<section class="section">
+  <h2>After You Download</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Step 1</h3>
+      <p>Open the folder in VS Code.</p>
+    </div>
+
+    <div class="card">
+      <h3>Step 2</h3>
+      <p>Edit the text, colors, and sections.</p>
+    </div>
+
+    <div class="card">
+      <h3>Step 3</h3>
+      <p>Preview in your browser and keep improving.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Sunday Creative Studio. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
